@@ -1,0 +1,8 @@
+Fig. 4(a)                        numeric cells in [0.0001, 0.001):   0; equal to a draw among the first 20000:   0
+Fig. 4(b)                        numeric cells in [0.0001, 0.001):   0; equal to a draw among the first 20000:   0
+Fig. 2(a)                        numeric cells in [0.0001, 0.001):   0; equal to a draw among the first 20000:   0
+Fig. 2(b)                        numeric cells in [0.0001, 0.001):   0; equal to a draw among the first 20000:   0
+Fig. 2(c)-(d), Fig. 3(c)-(d)     numeric cells in [0.0001, 0.001):   0; equal to a draw among the first 20000:   0
+Fig. 4(c)-(d)                    numeric cells in [0.0001, 0.001): 347; equal to a draw among the first 20000: 338; stream positions 205..404
+Fig. 6(d)                        numeric cells in [0.0001, 0.001):   0; equal to a draw among the first 20000:   0
+Fig. 6(e)                        numeric cells in [0.0001, 0.001):   0; equal to a draw among the first 20000:   0

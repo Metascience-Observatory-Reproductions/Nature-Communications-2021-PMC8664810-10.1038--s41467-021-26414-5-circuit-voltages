@@ -1,0 +1,41 @@
+1. Floor cells: published equals the row's draw to 1e-15 (a chance match has probability ~2e-12 per cell)
+   SS corner:  52 of 100 cells; range 0.000126..0.000981 mV; draws in [0.0001, 0.001): True
+   SS edge  :  57 of 100 cells; range 0.000126..0.000982 mV; draws in [0.0001, 0.001): True
+   SS bulk  :  59 of 100 cells; range 0.000126..0.000989 mV; draws in [0.0001, 0.001): True
+   ST corner:  43 of 100 cells; range 0.000120..0.000984 mV; draws in [0.0001, 0.001): True
+   ST edge  :  54 of 100 cells; range 0.000114..0.000986 mV; draws in [0.0001, 0.001): True
+   ST bulk  :  73 of 100 cells; range 0.000114..0.000999 mV; draws in [0.0001, 0.001): True
+   total 338 of 600 cells
+2. The three columns of a block share one floor value per row
+   SS: corner = edge = bulk to the last digit in 18 of 100 rows (e.g. sheet rows [34, 35, 60]); at least two columns share the value in 62 rows
+   ST: corner = edge = bulk to the last digit in 22 of 100 rows (e.g. sheet rows [19, 20, 21]); at least two columns share the value in 59 rows
+3. Cells that are not floor cells never fall below the row's draw
+   SS corner:  48 cells above the draw; smallest remainder 2.551e-04 mV; cells below the draw: 0
+   SS edge  :  43 cells above the draw; smallest remainder 2.551e-04 mV; cells below the draw: 0
+   SS bulk  :  41 cells above the draw; smallest remainder 1.000e-04 mV; cells below the draw: 0
+   ST corner:  57 cells above the draw; smallest remainder 1.322e-02 mV; cells below the draw: 0
+   ST edge  :  46 cells above the draw; smallest remainder 1.322e-02 mV; cells below the draw: 0
+   ST bulk  :  27 cells above the draw; smallest remainder 3.524e-02 mV; cells below the draw: 0
+4. Non-floor cells below 0.001 mV (inside the draw range, but not equal to the draw)
+   SS corner: 3 [row 10: remainder 5.101715e-04] [row 15: remainder 2.550858e-04] [row 69: remainder 5.101715e-04]
+   SS edge  : 1 [row 90: remainder 2.550858e-04]
+   SS bulk  : 5 [row 21: remainder 5.101715e-04] [row 26: remainder 2.550858e-04] [row 36: remainder 5.101715e-04] [row 78: remainder 5.101715e-04] [row 101: remainder 1.000000e-04]
+   ST corner: 0
+   ST edge  : 0
+   ST bulk  : 0
+5. Remainders (published - draw) repeat across rows and columns
+   SS: 132 non-floor cells hold 78 distinct remainders (rounded to 1e-10 mV); 20 of them occur more than once (max 12 times)
+      shared between corner and edge: 12; corner and bulk: 6; edge and bulk: 7
+   ST: 130 non-floor cells hold 69 distinct remainders (rounded to 1e-10 mV); 23 of them occur more than once (max 13 times)
+      shared between corner and edge: 10; corner and bulk: 5; edge and bulk: 5
+   SS bulk remainders in the last sheet rows (round to 4 decimals): row 98: 0.0023000000, row 99: 0.0230000000, row 100: 0.0045000000, row 101: 0.0001000000
+6. Frequency columns
+   SS and ST frequency columns identical: True; 1000000..5000000 Hz, 100 rows; max |f - linspace(1e6, 5e6, 100)| = 4.95 Hz
+7. Where each curve peaks (Methods give the resonance frequency f0 = 2.77 MHz and an input of 2.77 MHz)
+   SS corner: maximum 0.2720 mV at 2818180 Hz (sheet row 49)
+   SS edge  : maximum 0.1723 mV at 2818180 Hz (sheet row 49)
+   SS bulk  : maximum 0.0403 mV at 1080810 Hz (sheet row 6)
+   ST corner: maximum 16.7092 mV at 2858590 Hz (sheet row 50)
+   ST edge  : maximum 2.8732 mV at 3505050 Hz (sheet row 66)
+   ST bulk  : maximum 2.3444 mV at 1121210 Hz (sheet row 7)
+8. Stream positions (0-based): SS floor draws 205-304, ST floor draws 305-404; see scan_sheets.py for draws 0-204 and the other sheets
