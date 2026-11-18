@@ -12,6 +12,10 @@
 Deyuan Zou, Tian Chen, Wenjing He, Jiacheng Bao, Ching Hua Lee, Houjun Sun, Xiangdong Zhang. "Observation of hybrid higher-order skin-topological effect in non-Hermitian topolectrical circuits". *Nature Communications* 12, 7201 (2021).
 DOI: [10.1038/s41467-021-26414-5](https://doi.org/10.1038/s41467-021-26414-5) · Europe PMC: [PMC8664810](https://europepmc.org/article/PMC/PMC8664810)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 Supplementary spreadsheet `41467_2021_26414_MOESM2_ESM.xls`, sheet `Fig. 4(c)-(d)`, rows 4–103 (100 frequencies, 1–5 MHz). Columns A–D hold "Frequency (Hz)", "corner", "edge", "bulk" for the SS effect (title in A1: "The voltages (corner, edge and bulk) with the frequency for the hybrid second-order  SS effects(mV)."); columns M–P hold the same for the ST effect (M1: "... second-order ST effects(mV)."). `<name>.csv` is a transcription of the whole sheet, with `SS`/`ST` prefixed to the repeated column names. The article lists two supplementary items, "Supplementary File" and "Source data"; I take MOESM2 (a workbook with one tab per figure) to be the Source Data file (an inference, not checked).
@@ -190,7 +194,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the National key R & D Program of China under Grant No. 2017YFA0303800, the National Natural Science Foundation of China (91850205) and C.H. Lee acknowledges support from Singapore MOE Tier I grant WBS: R-144-000-435-133."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
